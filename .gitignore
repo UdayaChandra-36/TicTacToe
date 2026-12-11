@@ -1,0 +1,13 @@
+
+# Ignore compiled Java files
+*.class
+
+# Ignore Eclipse build output
+bin/
+
+# Ignore Maven build output
+target/
+
+# Ignore operating system files
+.DS_Store
+Thumbs.db
